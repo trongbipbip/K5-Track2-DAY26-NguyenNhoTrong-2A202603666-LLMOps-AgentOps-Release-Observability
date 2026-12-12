@@ -1,0 +1,1 @@
+gate	pass	17s	https://github.com/trongbipbip/K5-Track2-DAY26-NguyenNhoTrong-2A202603666-LLMOps-AgentOps-Release-Observability/actions/runs/48990198702/job/150682737935

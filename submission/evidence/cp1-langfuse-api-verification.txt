@@ -1,0 +1,7 @@
+Verified on 2026-12-12 with Langfuse API v2 observations and scores_v3.
+Example 1 trace 2f69c33419dba6fc32f6fc6e80531727: agent_run [hello_agent], two call_llm generations, say_hello TOOL.
+Example 2 trace 391d704f05d9c533756cbc9cccac2878: trace_name=hello-agent-request; tags=google-adk,cookbook; metadata example=named-trace; say_hello TOOL.
+Example 3 trace 61019cd3bf115e22e35553bc5ed59288: invoke_workflow research_pipeline; agent_run [researcher] and agent_run [writer]; two call_llm generations.
+Example 4 trace 79e4319381e03cc978668ce7e2cdf896: adk-request SPAN, say_hello TOOL; score user-feedback=1.0, data_type=NUMERIC.
+The CP1 command completed and printed Scored trace_id: 79e4319381e03cc978668ce7e2cdf896.
+This API verification is text evidence; Langfuse UI screenshots still need to be captured.

@@ -1,0 +1,10 @@
+Verified from CLI reports and Langfuse API v2 observations on 2026-12-12.
+Dataset ds-3dbc24500a, student 2A202603666.
+v1 version v1-417e8368, digest sha256:417e8368e80dc27a. All 20 eval items have trace_id.
+v1 T004 trace 7004cb6403c3f9d044221c447596fb77: predicted escalate=true; gold=false.
+v1 T008 trace 8789d456c37d2d94e71f9cb83fffcf32: predicted escalate=true; gold=false.
+v2 version v2-bed39f4e, digest sha256:bed39f4ef42d4839. All 20 eval items have trace_id.
+v2 T004 trace 3f6efe08db3381541e74f2613f0cf189: predicted escalate=false; gold=false.
+Hotfix digest sha256:19f2c7b21e153937. Release rel-370fbd97fd candidate T005 trace 65e990d6d0414a74713bf5cbeedd8852: lookup_order TOOL level ERROR, status 400 Bad Request: missing required parameter 'order_id'; predicted P3, gold P2.
+Release rel-370fbd97fd candidate T010 trace 3b8378ee5c1a77a7cd59df96a527ef41: lookup_order TOOL level ERROR, same status; predicted P1, gold P2.
+This API verification is text evidence; Langfuse UI screenshots still need to be captured.
